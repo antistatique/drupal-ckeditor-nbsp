@@ -7,6 +7,7 @@ use Drupal\filter\FilterProcessResult;
 use Drupal\KernelTests\KernelTestBase;
 use Drupal\nbsp\Plugin\Filter\NbspCleanerFilter;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -51,6 +52,7 @@ class NbspCleanerFilterTest extends KernelTestBase {
    *
    * @dataProvider providerTexts
    */
+  #[DataProvider('providerTexts')]
   public function testCleanerFilter($input, $expected) {
     $filter = $this->filters['nbsp_cleaner_filter'];
 

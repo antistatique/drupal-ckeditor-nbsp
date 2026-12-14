@@ -23,6 +23,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - ci: remove PhpDeprecationDetector (phpdd) job, tool and docs
 
+### Fixed
+- test: add the DataProvider attribute missing for PHPUnit 12
+
 ## [3.1.3] - 2026-10-19
 ### Fixed
 - fix(tests): remove stray `@group kevin` from the CKEditor 5 test
